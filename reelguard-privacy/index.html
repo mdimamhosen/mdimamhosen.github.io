@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ReelGuard: Privacy Policy</title>
+<meta name="description" content="Privacy policy for ReelGuard, the daily limit for Instagram Reels, YouTube Shorts and TikTok. No account; counts stay on your phone.">
+<style>
+:root{--ink:#F6EEE3;--soft:#B9ABA2;--brass:#E9B45C;--card:#1B161E;--line:#3A3040;--bg:#120E14}
+*{box-sizing:border-box;margin:0}
+body{font:18px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--ink);background:var(--bg)}
+a{color:var(--brass)}
+.stage{position:relative;height:clamp(300px,48vh,460px);overflow:hidden;background:radial-gradient(60% 70% at 50% 62%,#F3C77E88,#7C4A2A44 55%,var(--bg))}
+.curtain{position:absolute;top:0;bottom:0;width:50%;background:repeating-linear-gradient(90deg,#3A0F18 0 4%,#9E2E3A 9%,#5C1824 14%,#B8404A 19%,#3A0F18 24%)}
+.curtain.l{left:0;transform-origin:left;animation:openL 2s cubic-bezier(.6,.05,.2,1) .3s both}
+.curtain.r{right:0;transform-origin:right;animation:openR 2s cubic-bezier(.6,.05,.2,1) .3s both}
+.curtain::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#0006,#0000 30%,#0007)}
+.pelmet{position:absolute;left:0;right:0;top:0;height:46px;background:#3A0F18;border-bottom:2px solid #E9B45C99;
+  -webkit-mask:radial-gradient(28px 22px at 28px 46px,#0000 98%,#000) -28px 0/56px 100%;mask:radial-gradient(28px 22px at 28px 46px,#0000 98%,#000) -28px 0/56px 100%}
+@keyframes openL{from{transform:scaleX(1)}to{transform:scaleX(.2)}}
+@keyframes openR{from{transform:scaleX(1)}to{transform:scaleX(.2)}}
+.hero{position:absolute;left:0;right:0;top:50%;transform:translateY(-38%);text-align:center;padding:0 20px;animation:rise 1s ease 1.4s both}
+.hero small{display:block;font-size:13px;letter-spacing:.2em;font-weight:700;color:#F3D9AE}
+.hero h1{font-size:clamp(40px,8vw,68px);line-height:1;letter-spacing:-.03em;font-weight:850;margin-top:10px;text-shadow:0 6px 30px #0008}
+@keyframes rise{from{opacity:0;transform:translateY(-20%)}}
+main{width:min(760px,calc(100% - 32px));margin:36px auto 0}
+.lede{font-size:21px;color:var(--soft)}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin:28px 0 8px}
+.facts div{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:18px 20px}
+.facts strong{display:block;font-size:19px;line-height:1.3}.facts span{display:block;color:var(--soft);font-size:15px;line-height:1.45;margin-top:4px}
+h2{font-size:24px;margin:38px 0 8px;letter-spacing:-.01em}
+p+p,ul{margin-top:10px}ul{padding-left:22px}li+li{margin-top:6px}
+.small{color:var(--soft);font-size:15px;margin-top:40px}
+footer{text-align:center;color:var(--soft);font-size:14px;padding:36px 0 44px}
+@media (prefers-reduced-motion:reduce){.curtain{animation:none;transform:scaleX(.2)}.hero{animation:none}}
+</style>
+</head>
+<body>
+<div class="stage" aria-hidden="true"><div class="curtain l"></div><div class="curtain r"></div><div class="pelmet"></div></div>
+<div class="hero" style="top:calc(clamp(300px,48vh,460px)/2)"><small>REELGUARD</small><h1>Privacy policy</h1></div>
+<main>
+  <p class="lede">ReelGuard helps you set a daily limit on Instagram Reels, YouTube Shorts and TikTok. It has no account and no server of its own. What it counts stays on your phone.</p>
+  <div class="facts">
+    <div><strong>No account</strong><span>Nothing to sign up for.</span></div>
+    <div><strong>Counts, not content</strong><span>It keeps numbers per day. Never screen text.</span></div>
+    <div><strong>One ad</strong><span>A banner on the Insights tab only.</span></div>
+  </div>
+
+  <h2>What ReelGuard stores</h2>
+  <ul>
+    <li><strong>Daily counts</strong>: for each feed you guard, how many videos you moved through, how many times the feed was paused and how many breaks you took, per day.</li>
+    <li><strong>Your settings</strong>: which feeds are guarded, their daily limits, break length, breaks per day, whether the live counter shows, and your theme.</li>
+    <li><strong>Minutes per app</strong> (only if you allow Usage access): read from Android's own usage record for Instagram, YouTube and TikTok when you open Insights. ReelGuard does not keep a copy beyond showing it.</li>
+  </ul>
+  <p>All of this is kept in the app's private storage on your phone. Backups are switched off, so it is not copied to the cloud. ReelGuard does not send any of it anywhere. You can export it as a file or delete it in Settings, and uninstalling the app removes it.</p>
+
+  <h2>The Accessibility Service</h2>
+  <p>ReelGuard uses Android's Accessibility Service API to do its one job: recognise the short-video feeds you chose, count videos and show the pause screen when you reach your limit. You switch it on yourself in Android Settings, after ReelGuard explains it.</p>
+  <ul>
+    <li>It reacts only inside Instagram, YouTube and TikTok, and only for the feeds you turned on.</li>
+    <li>It checks short on-screen labels, such as "Reels", "Shorts", "For you" or "Like", against a fixed list to tell whether a short-video feed is showing. The labels are discarded straight away.</li>
+    <li>It never saves, sends or shares screen text, messages, captions, screenshots, passwords or anything you type, and it does not act on your behalf except to draw the pause screen and the small counter.</li>
+    <li>You can switch it off at any time in Settings &rsaquo; Accessibility &rsaquo; ReelGuard.</li>
+  </ul>
+
+  <h2>Permissions</h2>
+  <ul>
+    <li><strong>Accessibility Service</strong> to count videos in the feeds you chose and pause a feed at your limit (see above).</li>
+    <li><strong>Usage access</strong> (optional) to show minutes per app in Insights.</li>
+    <li><strong>Internet and network state</strong> for the banner ad only.</li>
+  </ul>
+  <p>ReelGuard does not ask for location, contacts, photos, camera, microphone or "display over other apps".</p>
+
+  <h2>Advertising</h2>
+  <p>ReelGuard is free and shows one banner ad, on the Insights tab. Ads are provided by Google AdMob. Where the law requires it (for example in the EEA, the UK and Switzerland), ReelGuard asks for your consent with Google's consent form before any ad is requested, and you can change your choice later under Settings &rsaquo; Ad privacy choices.</p>
+  <p>To show and measure ads, the Google Mobile Ads SDK may collect your device's advertising ID, IP address (used for approximate location), app interactions such as ad taps, and diagnostic information. Google's use of this data is described in <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from sites or apps that use our services</a>. You can reset or delete your advertising ID in Android Settings &rsaquo; Privacy &rsaquo; Ads.</p>
+  <p>The ad is never shown on the pause screen, inside other apps or during setup. Ads never see your counts.</p>
+
+  <h2>Children</h2>
+  <p>ReelGuard is not directed at children under 13 and does not knowingly collect personal information from them.</p>
+
+  <h2>Changes and contact</h2>
+  <p>If this policy changes, the new version will be posted on this page with a new date. Questions: <a href="mailto:mdimam.cse9.bu@gmail.com">mdimam.cse9.bu@gmail.com</a>.</p>
+  <p class="small">Last updated 15 December 2026. ReelGuard is an independent app and is not affiliated with Instagram, YouTube, TikTok or their owners.</p>
+</main>
+<footer>ReelGuard · Made by Md Imam Hosen</footer>
+</body>
+</html>
